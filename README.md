@@ -1,2 +1,7 @@
 # Rishurever
 MUSIC-bot-repo
+
+
+MADE BY MADARA
+
+REPO COMPLETED
